@@ -1,0 +1,51 @@
+.results-card {
+  width: 100%;
+  text-align: left;
+}
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+.result-option {
+  background-color: #3D3D4D;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 45px;
+}
+.result-bar {
+  background-color: #7B68EE;
+  border-radius: 8px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+  color: white;
+  white-space: nowrap;
+  transition: width 0.5s ease-in-out;
+  box-sizing: border-box;
+}
+.option-text {
+  font-weight: 500;
+}
+.option-percent {
+  font-weight: 500;
+  opacity: 0.8;
+}
+.option-votes {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #A0A0B0;
+  font-weight: 500;
+}
+.total-votes {
+  font-weight: bold;
+  margin-top: 20px;
+  text-align: center;
+}

@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1E1E2D;
+  color: #F0F0F0;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  padding: 20px;
+}
+
+.card {
+  background-color: #2D2D3D;
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+h1 { font-weight: 700; }
+h2 { font-weight: 500; }
+
+.figma-button {
+  background-color: #7B68EE;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.figma-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(123, 104, 238, 0.4);
+}
+
+.figma-input {
+  background-color: #3D3D4D;
+  border: 1px solid #555;
+  border-radius: 8px;
+  color: white;
+  padding: 14px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+.student-list {
+  margin-top: 30px;
+  text-align: left;
+}
+.student-list ul {
+  list-style: none;
+  padding: 0;
+}
+.student-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #3e4451;
+}
+.remove-btn {
+  background-color: #ff4d4d;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  margin: 0;
+}
+.past-polls-container .past-poll-item {
+  margin: 20px 0;
+  border-top: 1px solid #3e4451;
+  padding-top: 20px;
+}

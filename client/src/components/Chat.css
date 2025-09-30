@@ -1,0 +1,59 @@
+.chat-toggle-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  z-index: 999;
+}
+.chat-popup {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 350px;
+  height: 450px;
+  background-color: #2D2D3D;
+  border: 1px solid #3D3D4D;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  animation: slide-up 0.3s ease-out;
+}
+@keyframes slide-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.chat-header {
+  padding: 15px;
+  background-color: #1E1E2D;
+  text-align: center;
+}
+.chat-messages {
+  flex-grow: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.chat-messages::-webkit-scrollbar { width: 6px; }
+.chat-messages::-webkit-scrollbar-thumb { background: #7B68EE; border-radius: 3px; }
+.chat-messages::-webkit-scrollbar-track { background: #3D3D4D; }
+.chat-message { display: flex; flex-direction: column; }
+.message-bubble { padding: 10px 15px; border-radius: 18px; max-width: 80%; text-align: left; }
+.chat-message:not(.own-message) .message-bubble { background-color: #3D3D4D; align-self: flex-start; border-bottom-left-radius: 4px; }
+.chat-message.own-message { align-items: flex-end; }
+.own-message .message-bubble { background-color: #7B68EE; color: white; align-self: flex-end; border-bottom-right-radius: 4px; }
+.message-sender { font-size: 0.8rem; font-weight: bold; margin-bottom: 4px; display: block; }
+.own-message .message-sender { color: #E0E0E0; }
+.message-text { margin: 0; word-wrap: break-word; }
+.message-timestamp { font-size: 0.7rem; color: #A0A0B0; display: block; text-align: right; margin-top: 5px; }
+.own-message .message-timestamp { color: #E0E0E0; }
+.chat-form { display: flex; padding: 10px; border-top: 1px solid #3D3D4D; background-color: #1E1E2D; }
+.chat-form input { flex-grow: 1; border-right: none; border-top-right-radius: 0; border-bottom-right-radius: 0; margin: 0; }
+.chat-form button { border-top-left-radius: 0; border-bottom-left-radius: 0; margin: 0; }
